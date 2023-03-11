@@ -21,3 +21,5 @@ Writing the json data scraped to a file
 The setup to scrape robots, noIndex, and to open the page is at the beginning. There's a section to edit in code to scrape each individual component. 
 
 At the end, once the information is collected, it gets written to the json file along with a timestamp of when it was scraped to keep track of how old the data is. 
+
+To run the script, do ```node [filename].js```. Make sure you're cded into the correct folder and also if you changed branches, you might need to reinstall puppeteer and robots-parser.
