@@ -6,7 +6,7 @@ Example:
 Response:
 ```
 {
-   email: "test@tamu.edu"`
+   email: "test@tamu.edu"
    name: "Test User"
 }
 ```
