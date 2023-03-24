@@ -15,6 +15,7 @@ Fields:
    perks: ["Pool", "Air Conditioning"],
    rent_url: "zillow.com"
 }
+```
 
 ### `GET /api/profiles/{userID}`
 Response:
