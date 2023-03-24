@@ -16,6 +16,12 @@ Fields:
    rent_url: "zillow.com"
 }
 ```
+Response:
+```
+{
+   roomID: "123abc"
+}
+```
 
 ## Frontend
 ### `GET /api/profiles/{userID}`
