@@ -37,8 +37,9 @@ Fields:
 Response:
 ```
 {
-   email: "test@tamu.edu"
-   name: "Test User"
+   name: "Test User",
+   email: "testuser@tamu.edu",
+   favorites: ["roomID", "roomID"]
 }
 ```
 
