@@ -4,6 +4,7 @@ Example:
 ## Scraper
 ### `POST /api/rooms/`
 **Puts a new room in the database**
+
 Fields:
 ```
 {
