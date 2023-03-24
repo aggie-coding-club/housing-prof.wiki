@@ -17,6 +17,7 @@ Fields:
 }
 ```
 
+## Frontend
 ### `GET /api/profiles/{userID}`
 Response:
 ```
