@@ -1,6 +1,3 @@
-Lets put API routes and documentation here.
-
-Example:
 ## Scraper
 ### `POST /api/rooms/`
 **Puts a new room in the database**
