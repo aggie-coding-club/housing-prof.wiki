@@ -1,4 +1,5 @@
-## Scraper
+# Scraper
+## Rooms
 ### `POST /api/rooms/`
 **Puts a new room in the database**
 
@@ -32,7 +33,8 @@ Fields:
 }
 ```
 
-## Frontend
+# Frontend
+## Profiles
 ### `GET /api/profiles/{userID}`
 Response:
 ```
