@@ -25,6 +25,16 @@ Response:
 }
 ```
 
+### `PUT /api/rooms/{roomID}`
+**Update a room**
+
+Fields:
+```
+{
+   price: 1020
+}
+```
+
 ## Frontend
 ### `GET /api/profiles/{userID}`
 Response:
