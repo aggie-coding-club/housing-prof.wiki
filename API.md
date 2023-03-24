@@ -1,4 +1,5 @@
-Lets put API routes and documentation here
+Lets put API routes and documentation here.
+
 Example:
 
 ### `GET /api/profiles/{userID}`
