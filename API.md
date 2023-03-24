@@ -2,7 +2,7 @@ Lets put API routes and documentation here.
 
 Example:
 ## Scraper
-### `PUT /api/rooms/{roomID}`
+### `PUT /api/rooms/`
 Fields:
 ```
 {
